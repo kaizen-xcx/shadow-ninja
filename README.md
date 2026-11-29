@@ -13,7 +13,23 @@ A graphical, turn-based stealth game built in Python for **Stanford's Code in Pl
    * **👀 Peek Slice:** Preview a slice of room rows ahead without ending your turn.
 5. Click **🔄 Restart** anytime to start a fresh run.
 
+
 ## Setup & Run
 1. Install dependencies from `requirements.txt`:
-   ```bash
-   py -m pip install -r requirements.txt
+   * **Windows:**
+     ```bash
+     py -m pip install -r requirements.txt
+     ```
+   * **macOS / Linux:**
+     ```bash
+     python3 -m pip install -r requirements.txt
+     ```
+2. Run the game:
+   * **Windows:**
+     ```bash
+     py game.py
+     ```
+   * **macOS / Linux:**
+     ```bash
+     python3 game.py
+     ```
